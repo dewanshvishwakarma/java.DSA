@@ -1,5 +1,7 @@
 package stack;
 
+import java.util.Stack;
+
 public class LC735_astronoid_collision {
 
 
